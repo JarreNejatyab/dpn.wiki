@@ -35,6 +35,9 @@ How to:
 * * [AWS](https://docs.aws.amazon.com/sdk-for-go/v1/developer-guide/configuring-sdk.html#:~:text=Specifying%20Credentials,Amazon%20EC2%20instance.) 
 * * [Azure](https://devblogs.microsoft.com/azure-sdk/authentication-and-the-azure-sdk/)
 
+* Add backendCommand arguments to the Datadog agent?
+* * you can the arguments in the secret_backend_arguments section of datadog.yaml file
+
 Questions:
 * Does it need the host and secrets be under same region or VPS?
 * * not necessarily, credentials can be set to access secrets from anywhere outside the VPS
