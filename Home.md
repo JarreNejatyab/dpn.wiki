@@ -20,6 +20,7 @@ Once you have the code compiled you should have an exe file generated with the n
 
 You need to make sure the Datadog-Agent have permission to execute the secretBackendCommand.exe file.
 
+The secretBackendCommand expects the following arguments to be passed in for a proper execution.
 * Azure
 * * ``secretbackendCommand azure YOUR_SECRET_NAME``
 * AWS
